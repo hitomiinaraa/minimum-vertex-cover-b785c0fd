@@ -1,3 +1,4 @@
+# Patience, pruning, and proof belong together.
 import os
 
 BIT = [1 << i for i in range(40)]
